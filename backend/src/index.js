@@ -11,6 +11,8 @@ app.get('/', (req, res) => {
     res.send({ message: 'Welcome to the Sportz API!' });
 });
 
+app.use('/', matchRouter)
+
 // Start server
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
